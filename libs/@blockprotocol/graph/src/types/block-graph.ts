@@ -72,10 +72,7 @@ export type GraphEmbedderMessages<
 };
 
 export type CreateResourceError =
-  | "FORBIDDEN"
-  | "INTERNAL_ERROR"
-  | "INVALID_INPUT"
-  | "NOT_IMPLEMENTED";
+  "FORBIDDEN" | "INTERNAL_ERROR" | "INVALID_INPUT" | "NOT_IMPLEMENTED";
 
 export type ReadOrModifyResourceError =
   | "FORBIDDEN"

@@ -55,13 +55,11 @@ export const validateCodegenParameters = (
     errors.push("`outputFolder` must be a string pointing to a directory");
   }
 
-  if (
-    !(
-      typeof targets === "object" &&
-      targets !== null &&
-      !Array.isArray(targets)
-    )
-  ) {
+  if (!(
+    typeof targets === "object" &&
+    targets !== null &&
+    !Array.isArray(targets)
+  )) {
     errors.push("`targets` must be an object");
   } else {
     for (const [fileName, targetsForFile] of Object.entries(targets)) {
@@ -82,12 +80,9 @@ export const validateCodegenParameters = (
             continue;
           }
 
-          if (
-            !(
-              "sourceTypeId" in target &&
-              typeof target.sourceTypeId === "string"
-            )
-          ) {
+          if (!(
+            "sourceTypeId" in target && typeof target.sourceTypeId === "string"
+          )) {
             errors.push(
               `each entry under file '${fileName}' in 'targets' must have a 'sourceTypeId' string`,
             );
@@ -112,9 +107,9 @@ export const validateCodegenParameters = (
   }
 
   if (typeNameOverrides !== undefined) {
-    if (
-      !(typeof typeNameOverrides === "object" && typeNameOverrides !== null)
-    ) {
+    if (!(
+      typeof typeNameOverrides === "object" && typeNameOverrides !== null
+    )) {
       errors.push("`typeNameOverrides` must be an object");
     } else {
       for (const [typeId, typeNameOverride] of Object.entries(
@@ -149,12 +144,10 @@ export const validateCodegenParameters = (
         "overrides" in typeIdAliases &&
         typeIdAliases.overrides !== undefined
       ) {
-        if (
-          !(
-            typeof typeIdAliases.overrides === "object" &&
-            typeIdAliases.overrides !== null
-          )
-        ) {
+        if (!(
+          typeof typeIdAliases.overrides === "object" &&
+          typeIdAliases.overrides !== null
+        )) {
           errors.push("`typeIdAliases.overrides` must be an object");
         } else {
           for (const [versionedUrl, alias] of Object.entries(

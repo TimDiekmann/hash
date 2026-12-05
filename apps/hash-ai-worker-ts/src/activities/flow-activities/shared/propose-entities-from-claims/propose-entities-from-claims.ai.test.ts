@@ -582,24 +582,22 @@ test(
       graphApiClient,
     });
 
-    const claims = ftse350Claims.map(
-      (claim): Claim => ({
-        ...claim,
-        claimId: entityIdFromComponents(
-          userAuthentication.actorId as OwnedById,
-          generateUuid() as EntityUuid,
-        ),
-        sources: [
-          {
-            type: "webpage",
-            location: {
-              uri: "https://www.londonstockexchange.com/indices/ftse-350/constituents/table",
-            },
-            loadedAt: new Date().toISOString(),
+    const claims = ftse350Claims.map((claim): Claim => ({
+      ...claim,
+      claimId: entityIdFromComponents(
+        userAuthentication.actorId as OwnedById,
+        generateUuid() as EntityUuid,
+      ),
+      sources: [
+        {
+          type: "webpage",
+          location: {
+            uri: "https://www.londonstockexchange.com/indices/ftse-350/constituents/table",
           },
-        ],
-      }),
-    );
+          loadedAt: new Date().toISOString(),
+        },
+      ],
+    }));
 
     const { proposedEntities } = await proposeEntitiesFromClaims({
       entitySummaries: ftse350EntitySummaries,

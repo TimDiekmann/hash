@@ -136,6 +136,5 @@ export const getCheckpoint = async () => {
   }
 
   return Context.current().info.heartbeatDetails as
-    | ResearchActionCheckpointState
-    | undefined;
+    ResearchActionCheckpointState | undefined;
 };

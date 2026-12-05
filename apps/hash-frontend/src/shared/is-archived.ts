@@ -11,9 +11,7 @@ import { isEntityPageEntity, isType } from "./is-of-type";
 
 export const isTypeArchived = (
   type:
-    | EntityTypeWithMetadata
-    | PropertyTypeWithMetadata
-    | DataTypeWithMetadata,
+    EntityTypeWithMetadata | PropertyTypeWithMetadata | DataTypeWithMetadata,
 ) => type.metadata.temporalVersioning.transactionTime.end.kind === "exclusive";
 
 export const isPageArchived = (pageEntity: Entity) => {

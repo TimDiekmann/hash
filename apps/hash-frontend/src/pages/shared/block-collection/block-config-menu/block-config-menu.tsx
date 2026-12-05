@@ -193,8 +193,7 @@ export const BlockConfigMenu: FunctionComponent<BlockConfigMenuProps> = ({
   const configProperties = extractConfigPropertySchemas(blockSchema ?? {});
 
   const entityData = blockEntity?.blockChildEntity.properties as
-    | JsonObject
-    | undefined;
+    JsonObject | undefined;
 
   if (anchorRef && typeof anchorRef === "function") {
     throw new Error(

@@ -14,13 +14,7 @@ export interface ValueCellProps extends TooltipCellProps {
 export type ValueCell = CustomCell<ValueCellProps>;
 
 export type EditorType =
-  | "boolean"
-  | "number"
-  | "string"
-  | "object"
-  | "emptyList"
-  | "null"
-  | "unknown";
+  "boolean" | "number" | "string" | "object" | "emptyList" | "null" | "unknown";
 
 export type OnTypeChange = (type: EditorType) => void;
 

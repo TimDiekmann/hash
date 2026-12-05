@@ -203,13 +203,13 @@ Back in `check_infected` , we similarly want to check for any messages about our
 <Tab title="JavaScript" >
 
 ```javascript
-let msgs = context.messages().filter(msg => msg.type === "test_result");
-msgs.forEach(msg => {
-     if (msg.data.sick) {
-     //do something
-       break;
-     }
-    })
+let msgs = context.messages().filter((msg) => msg.type === "test_result");
+msgs.forEach((msg) => {
+  if (msg.data.sick) {
+    //do something
+    break;
+  }
+});
 ```
 
 </Tab>

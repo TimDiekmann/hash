@@ -118,8 +118,7 @@ export const addBlockToBlockCollection: ImpureGraphFunction<
   });
 
   return linkEntity as
-    | Entity<HasSpatiallyPositionedContent>
-    | Entity<HasIndexedContent>;
+    Entity<HasSpatiallyPositionedContent> | Entity<HasIndexedContent>;
 };
 
 /**

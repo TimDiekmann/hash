@@ -338,14 +338,12 @@ export class OpenSearch extends DataSource implements SearchAdapter {
       throw new Error(JSON.stringify(resp));
     }
 
-    const hits = (body.hits.hits as RawHit[]).map(
-      (hit): SearchHit => ({
-        index: hit._index,
-        id: hit._id,
-        score: hit._score,
-        document: hit._source,
-      }),
-    );
+    const hits = (body.hits.hits as RawHit[]).map((hit): SearchHit => ({
+      index: hit._index,
+      id: hit._id,
+      score: hit._score,
+      document: hit._source,
+    }));
 
     const total = body.hits.total.value as number;
 

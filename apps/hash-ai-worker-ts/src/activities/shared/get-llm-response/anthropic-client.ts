@@ -51,9 +51,7 @@ export const anthropicMessageModelToMaxOutput: Record<
 
 export type AnthropicMessagesCreateParams = {
   tool_choice?:
-    | { type: "tool"; name: string }
-    | { type: "any" }
-    | { type: "auto" };
+    { type: "tool"; name: string } | { type: "any" } | { type: "auto" };
   model: AnthropicMessageModel;
   messages: MessageParam[];
 } & Omit<MessageCreateParamsNonStreaming, "model" | "messages">;

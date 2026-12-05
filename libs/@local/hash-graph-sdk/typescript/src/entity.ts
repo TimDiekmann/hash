@@ -109,8 +109,7 @@ type EntityData<Properties extends EntityProperties = EntityProperties> = {
 };
 
 type EntityInput<Properties extends PropertyObject> =
-  | GraphApiEntity
-  | SerializedEntity<Properties>;
+  GraphApiEntity | SerializedEntity<Properties>;
 
 const isSerializedEntity = <Properties extends EntityProperties>(
   entity: EntityInput<EntityProperties["properties"]>,

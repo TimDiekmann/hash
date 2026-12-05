@@ -303,8 +303,7 @@ export const proposeEntityFromClaimsAgent = async (params: {
     simplifiedPropertyTypeMappings: Record<string, BaseUrl>;
   }[];
   possibleOutgoingLinkTargetEntitySummaries: (
-    | LocalEntitySummary
-    | ExistingEntitySummary
+    LocalEntitySummary | ExistingEntitySummary
   )[];
   retryContext?: {
     retryCount: number;

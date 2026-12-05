@@ -259,10 +259,7 @@ export const EntitiesTable: FunctionComponent<{
   const createGetCellContent = useCallback(
     (entityRows: TypeEntitiesRow[]) =>
       ([colIndex, rowIndex]: Item):
-        | TextIconCell
-        | TextCell
-        | BlankCell
-        | CustomCell => {
+        TextIconCell | TextCell | BlankCell | CustomCell => {
         const columnId = columns[colIndex]?.id;
         if (columnId) {
           const row = entityRows[rowIndex];

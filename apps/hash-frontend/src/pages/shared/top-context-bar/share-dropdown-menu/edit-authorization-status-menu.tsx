@@ -56,9 +56,7 @@ const PrivacyStatusMenuItem = styled(MenuItem)(({ theme }) => ({
 }));
 
 export type EntityAuthorizationStatus =
-  | "public"
-  | "shared-with-others"
-  | "private";
+  "public" | "shared-with-others" | "private";
 
 export const entityAuthorizationStatusIcons = {
   public: <GlobeRegularIcon />,
