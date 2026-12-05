@@ -582,12 +582,10 @@ export const MentionSuggester: FunctionComponent<MentionSuggesterProps> = ({
               return (
                 <MentionSuggesterEntity
                   key={entity.metadata.recordId.entityId}
-                  entityType={
-                    getEntityTypeById(
-                      entitiesSubgraph,
-                      entity.metadata.entityTypeId,
-                    )!
-                  }
+                  entityType={getEntityTypeById(
+                    entitiesSubgraph,
+                    entity.metadata.entityTypeId,
+                  )!}
                   ref={selected ? selectedEntityRef : undefined}
                   selected={selected}
                   displaySubMenu={selected && displayEntitySubMenu}

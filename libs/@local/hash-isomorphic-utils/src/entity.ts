@@ -26,8 +26,7 @@ export type BlockEntity = Omit<Block, "blockChildEntity"> & {
 
 export type BlockCollectionContentItem = {
   linkEntity:
-    | LinkEntity<HasIndexedContent>
-    | LinkEntity<HasSpatiallyPositionedContent>;
+    LinkEntity<HasIndexedContent> | LinkEntity<HasSpatiallyPositionedContent>;
   rightEntity: BlockEntity;
 };
 

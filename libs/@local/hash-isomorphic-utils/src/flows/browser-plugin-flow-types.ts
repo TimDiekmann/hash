@@ -25,10 +25,7 @@ export type AutomaticInferenceTriggerInputs = Subtype<
 >;
 
 export type ManualInferenceTriggerInputName =
-  | "draft"
-  | "entityTypeIds"
-  | "model"
-  | "visitedWebPage";
+  "draft" | "entityTypeIds" | "model" | "visitedWebPage";
 
 export type ManualInferenceTriggerInputs = Subtype<
   Record<ManualInferenceTriggerInputName, Payload>,

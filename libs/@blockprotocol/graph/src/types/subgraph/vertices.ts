@@ -37,9 +37,7 @@ export type EntityVertex<
 > = { kind: "entity"; inner: Entity<Properties> };
 
 export type OntologyVertex =
-  | DataTypeVertex
-  | PropertyTypeVertex
-  | EntityTypeVertex;
+  DataTypeVertex | PropertyTypeVertex | EntityTypeVertex;
 
 export type KnowledgeGraphVertex<
   Properties extends EntityPropertiesObject | null = Record<

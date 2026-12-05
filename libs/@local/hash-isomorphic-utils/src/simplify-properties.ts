@@ -9,8 +9,7 @@ import { camelCase } from "lodash-es";
 
 /** @see https://stackoverflow.com/a/65015868/17217717 */
 type CamelCase<S extends string> = S extends
-  | `${infer P1}-${infer P2}${infer P3}`
-  | `${infer P1}_${infer P2}${infer P3}`
+  `${infer P1}-${infer P2}${infer P3}` | `${infer P1}_${infer P2}${infer P3}`
   ? `${Lowercase<P1>}${Uppercase<P2>}${CamelCase<P3>}`
   : Lowercase<S>;
 
@@ -29,10 +28,9 @@ type BeforeTrailingLast<
  * An entity properties object where the baseUrl keys have been replaced by the last segment of the URL, camelCased
  */
 export type SimpleProperties<Properties extends PropertyObject> = {
-  [Key in keyof Properties as BeforeTrailingLast<
-    Extract<Key, string>,
-    "/"
-  >]: Properties[Key];
+  [
+    Key in keyof Properties as BeforeTrailingLast<Extract<Key, string>, "/">
+  ]: Properties[Key];
 };
 
 export type Simplified<T extends Entity | BpEntity> = {

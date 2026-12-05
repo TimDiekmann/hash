@@ -4,16 +4,14 @@ import type { BaseUrl } from "@local/hash-graph-types/ontology";
 export class EntityTypeMismatchError extends Error {
   entityId: string;
   expectedEntityTypeIdOrBaseUrl:
-    | (BaseUrl | VersionedUrl)
-    | (BaseUrl | VersionedUrl)[];
+    (BaseUrl | VersionedUrl) | (BaseUrl | VersionedUrl)[];
 
   actualEntityTypeBaseUrl: BaseUrl | VersionedUrl;
 
   constructor(
     entityId: string,
     expectedEntityTypeIdOrBaseUrl:
-      | (BaseUrl | VersionedUrl)
-      | (BaseUrl | VersionedUrl)[],
+      (BaseUrl | VersionedUrl) | (BaseUrl | VersionedUrl)[],
     actualEntityTypeBaseUrl: BaseUrl | VersionedUrl,
   ) {
     super(

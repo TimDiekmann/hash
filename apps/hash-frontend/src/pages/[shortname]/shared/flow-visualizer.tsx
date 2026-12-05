@@ -536,8 +536,7 @@ export const FlowVisualizer = () => {
   const runFlow = useCallback(
     async (
       args:
-        | { outputs: FlowTrigger["outputs"]; webId: OwnedById }
-        | { reRun: true },
+        { outputs: FlowTrigger["outputs"]; webId: OwnedById } | { reRun: true },
     ) => {
       let flowInputs: FlowInputs[number];
 

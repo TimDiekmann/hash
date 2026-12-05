@@ -24,6 +24,4 @@ export type GetTabContentRequest = {
 export type GetTabContentReturn = WebPage;
 
 export type Message =
-  | InferEntitiesRequest
-  | CancelInferEntitiesRequest
-  | GetTabContentRequest;
+  InferEntitiesRequest | CancelInferEntitiesRequest | GetTabContentRequest;

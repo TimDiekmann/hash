@@ -7,8 +7,7 @@ export type GoogleOAuth2CallbackRequest = {
 };
 
 export type GoogleOAuth2CallbackResponse =
-  | { googleAccountEntityId: EntityId }
-  | ErrorResponse;
+  { googleAccountEntityId: EntityId } | ErrorResponse;
 
 export type GetGoogleTokenRequest = {
   googleAccountId: string;

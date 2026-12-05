@@ -13,22 +13,17 @@ export const isType = (
     | PropertyTypeWithMetadata
     | DataTypeWithMetadata,
 ): item is
-  | EntityTypeWithMetadata
-  | PropertyTypeWithMetadata
-  | DataTypeWithMetadata => "schema" in item;
+  EntityTypeWithMetadata | PropertyTypeWithMetadata | DataTypeWithMetadata =>
+  "schema" in item;
 
 export const isTypeEntityType = (
   type:
-    | EntityTypeWithMetadata
-    | PropertyTypeWithMetadata
-    | DataTypeWithMetadata,
+    EntityTypeWithMetadata | PropertyTypeWithMetadata | DataTypeWithMetadata,
 ) => type.schema.kind === "entityType";
 
 export const isTypePropertyType = (
   type:
-    | EntityTypeWithMetadata
-    | PropertyTypeWithMetadata
-    | DataTypeWithMetadata,
+    EntityTypeWithMetadata | PropertyTypeWithMetadata | DataTypeWithMetadata,
 ) => type.schema.kind === "propertyType";
 
 export const isEntityPageEntity = (item: Entity) =>

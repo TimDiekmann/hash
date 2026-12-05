@@ -205,8 +205,7 @@ export class ComponentView implements NodeView {
                     }
                     blockEntityId={
                       childEntity?.metadata.recordId.entityId as
-                        | EntityId
-                        | undefined
+                        EntityId | undefined
                     } // @todo make this always defined
                     blockEntityTypeId={this.block.meta.schema as VersionedUrl}
                     blockMetadata={this.block.meta}

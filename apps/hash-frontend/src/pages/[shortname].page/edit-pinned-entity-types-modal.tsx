@@ -65,8 +65,7 @@ const useDraggableInPortal = () => {
       const result = render(provided);
 
       const style = provided.draggableProps.style as
-        | DraggingStyle
-        | NotDraggingStyle;
+        DraggingStyle | NotDraggingStyle;
 
       if ("position" in style) {
         return createPortal(result, element);

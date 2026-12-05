@@ -47,8 +47,7 @@ const hasHowToBlockIntroduction: LinkType =
 
 export type TitleOrDescription = typeof titleKey;
 export type EntityType =
-  | typeof howToBlockIntroductionType
-  | typeof howToBlockStepType;
+  typeof howToBlockIntroductionType | typeof howToBlockStepType;
 
 export const App: BlockComponent<BlockEntity> = ({
   graph: { blockEntitySubgraph, readonly },

@@ -27,8 +27,7 @@ export type GlobalMachineActorIdentifier =
   (typeof globalMachineActorIdentifiers)[number];
 
 export type MachineActorIdentifier =
-  | GlobalMachineActorIdentifier
-  | WebMachineActorIdentifier;
+  GlobalMachineActorIdentifier | WebMachineActorIdentifier;
 
 /**
  * Retrieve a machine actor's accountId by its unique identifier
