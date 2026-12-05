@@ -73,9 +73,9 @@ const throwIfDuplicates = <
         extractBaseUrl(type.$id) === extractBaseUrl(inheritedType.$id) &&
         // Unless they belong directly to the exact same entity type version –
         // it might appear in multiple chains, e.g. Father <- Person, Salesman <- Person
-        inheritedType.inheritanceChain[ // the direct owner will be the last in the inheritance chain
-          inheritedType.inheritanceChain.length - 1
-        ]!.schema.$id !==
+        inheritedType
+          .inheritanceChain // the direct owner will be the last in the inheritance chain
+        [inheritedType.inheritanceChain.length - 1]!.schema.$id !==
           type.inheritanceChain[type.inheritanceChain.length - 1]!.schema.$id,
     );
 

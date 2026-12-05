@@ -18,9 +18,7 @@ import {
 import type { FlowDefinition } from "./types.js";
 
 export type GoalFlowTriggerInput =
-  | "Research guidance"
-  | "Entity Types"
-  | "Create as draft";
+  "Research guidance" | "Entity Types" | "Create as draft";
 
 export const goalFlowDefinition = {
   name: "Research and save to HASH",

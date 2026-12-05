@@ -432,8 +432,7 @@ export type AttachmentHasCreatorLink = {
 };
 
 export type AttachmentOutgoingLinkAndTarget =
-  | AttachmentBelongsToIssueLink
-  | AttachmentHasCreatorLink;
+  AttachmentBelongsToIssueLink | AttachmentHasCreatorLink;
 
 export type AttachmentOutgoingLinksByLinkEntityTypeId = {
   "https://hash.ai/@linear/types/entity-type/belongs-to-issue/v/1": AttachmentBelongsToIssueLink;

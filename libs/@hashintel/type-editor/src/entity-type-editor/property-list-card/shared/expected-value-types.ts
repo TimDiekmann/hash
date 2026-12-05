@@ -36,9 +36,7 @@ interface ObjectExpectedValue {
 }
 
 export type CustomExpectedValueData =
-  | PrimitiveExpectedValue
-  | ArrayExpectedValue
-  | ObjectExpectedValue;
+  PrimitiveExpectedValue | ArrayExpectedValue | ObjectExpectedValue;
 
 export interface CustomExpectedValue {
   id: string;

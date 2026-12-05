@@ -152,9 +152,7 @@ export type PropertyMetadataObject = {
 };
 
 export type PropertyMetadata =
-  | PropertyMetadataArray
-  | PropertyMetadataObject
-  | PropertyMetadataValue;
+  PropertyMetadataArray | PropertyMetadataObject | PropertyMetadataValue;
 
 export const isValueMetadata = (
   metadata: PropertyMetadata,

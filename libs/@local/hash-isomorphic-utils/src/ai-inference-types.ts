@@ -59,8 +59,7 @@ export type ProposedEntityLinkFields = {
 };
 
 export type ProposedEntity =
-  | BaseProposedEntity
-  | (BaseProposedEntity & ProposedEntityLinkFields);
+  BaseProposedEntity | (BaseProposedEntity & ProposedEntityLinkFields);
 
 export type InferenceTokenUsage = {
   prompt_tokens: number;

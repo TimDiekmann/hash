@@ -66,8 +66,7 @@ export const getEntityTypesReferencedByEntityType = (
   }
 
   const outwardEdges = subgraph.edges[baseUrl]?.[revisionId] as
-    | OntologyOutwardEdge[]
-    | undefined;
+    OntologyOutwardEdge[] | undefined;
 
   const ontologyVertexIds = {
     inheritsFrom: [],

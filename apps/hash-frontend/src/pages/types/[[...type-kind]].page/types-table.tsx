@@ -101,9 +101,7 @@ const typesTablesToTitle: Record<TypeTableKind, string> = {
 
 export const TypesTable: FunctionComponent<{
   types?: (
-    | EntityTypeWithMetadata
-    | PropertyTypeWithMetadata
-    | DataTypeWithMetadata
+    EntityTypeWithMetadata | PropertyTypeWithMetadata | DataTypeWithMetadata
   )[];
   kind: TypeTableKind;
 }> = ({ types, kind }) => {
