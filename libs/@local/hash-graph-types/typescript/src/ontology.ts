@@ -188,9 +188,7 @@ export type TupleConstraint = {
 };
 
 export type ValueConstraint = (
-  | SingleValueConstraint
-  | ArrayConstraint
-  | TupleConstraint
+  SingleValueConstraint | ArrayConstraint | TupleConstraint
 ) & { description?: string; label?: ValueLabel };
 
 export type CustomDataType = Subtype<

@@ -8,11 +8,7 @@ import { RadarRegularIcon } from "../../components/icons/radar-regular-icon";
 import { customColors } from "../../theme/palette";
 
 export type StatusId =
-  | "done"
-  | "working-poc"
-  | "in-progress"
-  | "next-up"
-  | "future";
+  "done" | "working-poc" | "in-progress" | "next-up" | "future";
 
 export type Status = {
   backgroundColor: string;

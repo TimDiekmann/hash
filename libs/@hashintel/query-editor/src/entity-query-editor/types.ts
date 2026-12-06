@@ -17,14 +17,10 @@ interface TypeFilter {
 
 type PropertyOperatorWithoutValue = "is empty" | "is not empty";
 type PropertyOperatorWithValue =
-  | "is"
-  | "is not"
-  | "contains"
-  | "does not contain";
+  "is" | "is not" | "contains" | "does not contain";
 
 export type PropertyOperator =
-  | PropertyOperatorWithoutValue
-  | PropertyOperatorWithValue;
+  PropertyOperatorWithoutValue | PropertyOperatorWithValue;
 
 export type FilterValue = boolean | number | string;
 export type FilterValueType = "boolean" | "number" | "string";
@@ -46,8 +42,7 @@ interface PropertyFilterWithoutValue {
 }
 
 export type PropertyFilter =
-  | PropertyFilterWithValue
-  | PropertyFilterWithoutValue;
+  PropertyFilterWithValue | PropertyFilterWithoutValue;
 
 export type FilterField = TypeFilter | PropertyFilter;
 

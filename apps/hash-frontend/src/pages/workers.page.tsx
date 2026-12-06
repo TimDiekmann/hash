@@ -58,13 +58,7 @@ import { headerHeight } from "./shared/virtualized-table/header";
 import type { VirtualizedTableSort } from "./shared/virtualized-table/header/sort";
 
 type FieldId =
-  | "web"
-  | "type"
-  | "name"
-  | "executedAt"
-  | "closedAt"
-  | "status"
-  | "cost";
+  "web" | "type" | "name" | "executedAt" | "closedAt" | "status" | "cost";
 
 const createColumns: (
   usageAvailable: boolean,

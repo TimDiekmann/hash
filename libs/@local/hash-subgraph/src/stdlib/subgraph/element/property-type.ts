@@ -56,8 +56,7 @@ export const getPropertyTypeById = (
   propertyTypeId: VersionedUrl,
 ): PropertyTypeWithMetadata | undefined =>
   getPropertyTypeByIdBp(subgraph as unknown as SubgraphBp, propertyTypeId) as
-    | PropertyTypeWithMetadata
-    | undefined;
+    PropertyTypeWithMetadata | undefined;
 
 /**
  * Gets a `PropertyTypeWithMetadata` by its `OntologyTypeVertexId` from within the vertices of the subgraph. Returns
@@ -72,8 +71,7 @@ export const getPropertyTypeByVertexId = (
   vertexId: OntologyTypeVertexId,
 ): PropertyTypeWithMetadata | undefined =>
   getPropertyTypeByVertexIdBp(subgraph as unknown as SubgraphBp, vertexId) as
-    | PropertyTypeWithMetadata
-    | undefined;
+    PropertyTypeWithMetadata | undefined;
 
 /**
  * Returns all `PropertyTypeWithMetadata`s within the vertices of the subgraph that match a given `BaseUrl`
@@ -150,9 +148,7 @@ export const guessSchemaForPropertyValue = (
   value: JsonValue,
 ): {
   schema:
-    | DataTypeWithMetadata["schema"]
-    | DataTypeWithMetadata["schema"][]
-    | null;
+    DataTypeWithMetadata["schema"] | DataTypeWithMetadata["schema"][] | null;
   isArrayOfSchema: boolean;
 } => {
   const firstSchema = propertyType.oneOf[0];

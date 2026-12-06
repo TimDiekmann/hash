@@ -19,8 +19,7 @@ export const SidebarMenuItem = ({
   faded?: boolean;
   popupState: PopupState;
 } & (
-  | { href: string; onClick?: null }
-  | { href?: null; onClick: () => void }
+  { href: string; onClick?: null } | { href?: null; onClick: () => void }
 )) => {
   return (
     <MenuItem

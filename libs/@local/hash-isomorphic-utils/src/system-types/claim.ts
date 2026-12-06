@@ -50,8 +50,7 @@ export type ClaimHasSubjectLink = {
 };
 
 export type ClaimOutgoingLinkAndTarget =
-  | ClaimHasObjectLink
-  | ClaimHasSubjectLink;
+  ClaimHasObjectLink | ClaimHasSubjectLink;
 
 export type ClaimOutgoingLinksByLinkEntityTypeId = {
   "https://hash.ai/@hash/types/entity-type/has-object/v/1": ClaimHasObjectLink;

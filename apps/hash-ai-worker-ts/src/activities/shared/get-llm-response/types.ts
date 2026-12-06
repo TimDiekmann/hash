@@ -59,8 +59,7 @@ export type OpenAiLlmParams<ToolName extends string = string> =
     >;
 
 export type LlmParams<ToolName extends string = string> =
-  | AnthropicLlmParams<ToolName>
-  | OpenAiLlmParams<ToolName>;
+  AnthropicLlmParams<ToolName> | OpenAiLlmParams<ToolName>;
 
 export type LlmRequestMetadata = {
   requestId: string;
@@ -129,11 +128,7 @@ export type ParsedLlmToolCall<
  * - `"stop_sequence"`: one of your provided custom `stop_sequences` was generated (Anthropic specific)
  */
 export type LlmStopReason =
-  | "stop"
-  | "tool_use"
-  | "length"
-  | "content_filter"
-  | "stop_sequence";
+  "stop" | "tool_use" | "length" | "content_filter" | "stop_sequence";
 
 export type LlmUsage = {
   /**

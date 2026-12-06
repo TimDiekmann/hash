@@ -36,9 +36,7 @@ export type LlmUserMessage = {
 export type LlmMessage = LlmAssistantMessage | LlmUserMessage;
 
 type LlmMessageContent = (
-  | LlmMessageTextContent
-  | LlmMessageToolUseContent
-  | LlmMessageToolResultContent
+  LlmMessageTextContent | LlmMessageToolUseContent | LlmMessageToolResultContent
 )[];
 
 export const mapLlmMessageToAnthropicMessage = (params: {

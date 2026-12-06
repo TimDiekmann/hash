@@ -6,8 +6,7 @@ import type {
 import type { BaseUrl } from "@local/hash-graph-types/ontology";
 
 export type PropertyValueWithSimplifiedProperties =
-  | PropertyValue
-  | PropertiesObjectWithSimplifiedProperties;
+  PropertyValue | PropertiesObjectWithSimplifiedProperties;
 
 export type PropertiesObjectWithSimplifiedProperties = {
   [_: string]: PropertyValueWithSimplifiedProperties;

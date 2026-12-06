@@ -59,8 +59,7 @@ export const checkIfWorkerShouldStop = async (
       const signalData = event.workflowExecutionSignaledEventAttributes.input;
 
       const inputData = parseHistoryItemPayload(signalData)?.[0] as
-        | FlowSignal
-        | undefined;
+        FlowSignal | undefined;
 
       if (
         inputData &&

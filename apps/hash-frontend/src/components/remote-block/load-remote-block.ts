@@ -5,9 +5,7 @@ import { memoizeFetchFunction } from "../../lib/memoize";
 import { crossFrameFetchFn } from "../sandbox/framed-block/util";
 
 export type UnknownBlock =
-  | string
-  | typeof HTMLElement
-  | ((...props: unknown[]) => ReactElement);
+  string | typeof HTMLElement | ((...props: unknown[]) => ReactElement);
 
 export type FetchSourceFn = (
   url: string,
