@@ -34,7 +34,6 @@ export const entityEditionRecordFromRealtimeMessage = (
     entityEditionId: obj.entity_edition_id as Uuid,
     properties: JSON.parse(obj.properties as string) as JsonObject,
     editionCreatedById: obj.edition_created_by_id as
-      | EditionCreatedById
-      | undefined,
+      EditionCreatedById | undefined,
   };
 };

@@ -8,9 +8,7 @@ import type {
 } from "../../api-types.gen";
 
 export type ExternalPageResolversGQL =
-  | "contents"
-  | "canUserEdit"
-  | "userPermissions";
+  "contents" | "canUserEdit" | "userPermissions";
 export type UnresolvedPageGQL = Omit<GQLPage, ExternalPageResolversGQL>;
 
 export const mapPageToGQL = (page: Page): UnresolvedPageGQL => ({
@@ -24,12 +22,7 @@ export const mapPageToGQL = (page: Page): UnresolvedPageGQL => ({
 });
 
 export type ExternalCommentResolversGQL =
-  | "canUserEdit"
-  | "hasText"
-  | "textUpdatedAt"
-  | "parent"
-  | "author"
-  | "replies";
+  "canUserEdit" | "hasText" | "textUpdatedAt" | "parent" | "author" | "replies";
 export type UnresolvedCommentGQL = Omit<
   GQLComment,
   ExternalCommentResolversGQL

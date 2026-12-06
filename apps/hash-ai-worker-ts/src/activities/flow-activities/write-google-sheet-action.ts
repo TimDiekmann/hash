@@ -208,8 +208,7 @@ export const writeGoogleSheetAction: FlowActionActivity<{
    */
   const { spreadsheetId: spreadsheetIdFromFailedAttempt } =
     (Context.current().info.heartbeatDetails as
-      | ActivityHeartbeatDetails
-      | undefined) ?? {};
+      ActivityHeartbeatDetails | undefined) ?? {};
 
   const newSheetName =
     "newSheetName" in googleSheet ? googleSheet.newSheetName : undefined;

@@ -35,8 +35,7 @@ export const getDataTypeById = (
   dataTypeId: VersionedUrl,
 ): DataTypeWithMetadata | undefined =>
   getDataTypeByIdBp(subgraph as unknown as SubgraphBp, dataTypeId) as
-    | DataTypeWithMetadata
-    | undefined;
+    DataTypeWithMetadata | undefined;
 
 export const mustGetDataTypeById = (
   subgraph: Subgraph,
@@ -62,8 +61,7 @@ export const getDataTypeByVertexId = (
   vertexId: OntologyTypeVertexId,
 ): DataTypeWithMetadata | undefined =>
   getDataTypeByVertexIdBp(subgraph as unknown as SubgraphBp, vertexId) as
-    | DataTypeWithMetadata
-    | undefined;
+    DataTypeWithMetadata | undefined;
 
 /**
  * Returns all `DataTypeWithMetadata`s within the vertices of the subgraph that match a given `BaseUrl`

@@ -11,9 +11,7 @@ import type {
  */
 export type GenericOutwardEdge<
   EdgeKind extends KnowledgeGraphEdgeKind | OntologyEdgeKind | SharedEdgeKind =
-    | KnowledgeGraphEdgeKind
-    | OntologyEdgeKind
-    | SharedEdgeKind,
+    KnowledgeGraphEdgeKind | OntologyEdgeKind | SharedEdgeKind,
   Reversed extends boolean = boolean,
   Endpoint extends GraphElementIdentifiers["identifier"] =
     GraphElementIdentifiers["identifier"],

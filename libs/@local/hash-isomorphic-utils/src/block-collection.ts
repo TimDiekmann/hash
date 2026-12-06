@@ -28,8 +28,7 @@ export const getBlockCollectionResolveDepth = ({
 
 const isSpatiallyPositionedProperties = (
   properties:
-    | HasSpatiallyPositionedContentProperties
-    | HasIndexedContentProperties,
+    HasSpatiallyPositionedContentProperties | HasIndexedContentProperties,
 ): properties is HasSpatiallyPositionedContentProperties => {
   const testProperty: keyof HasSpatiallyPositionedContentProperties =
     "https://hash.ai/@hash/types/property-type/rotation-in-rads/";

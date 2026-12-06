@@ -41,8 +41,7 @@ export const getOntologyEndpointsForOntologyOutwardEdge = (
   }
 
   const outwardEdges = subgraph.edges[baseUrl]?.[revisionId] as
-    | OntologyOutwardEdge[]
-    | undefined;
+    OntologyOutwardEdge[] | undefined;
 
   if (outwardEdges === undefined) {
     return [];

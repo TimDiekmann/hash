@@ -62,8 +62,7 @@ export const SelectorAutocompleteOption = ({
     (entityProperties?.[descriptionPropertyKey] as string | undefined);
 
   const mimeType = entityProperties?.[mimeTypePropertyKey] as
-    | string
-    | undefined;
+    string | undefined;
 
   const imageUrl = mimeType?.startsWith("image/")
     ? (entityProperties?.[fileUrlPropertyKey] as string | undefined)

@@ -408,8 +408,7 @@ export type LinearIntegration = {
 };
 
 export type LinearIntegrationOutgoingLinkAndTarget =
-  | LinearIntegrationSyncLinearDataWithLink
-  | LinearIntegrationUsesUserSecretLink;
+  LinearIntegrationSyncLinearDataWithLink | LinearIntegrationUsesUserSecretLink;
 
 export type LinearIntegrationOutgoingLinksByLinkEntityTypeId = {
   "https://hash.ai/@hash/types/entity-type/sync-linear-data-with/v/1": LinearIntegrationSyncLinearDataWithLink;

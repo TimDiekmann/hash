@@ -17,11 +17,7 @@ export type TextToken =
   | {
       tokenType: "mention";
       mentionType:
-        | "user"
-        | "page"
-        | "entity"
-        | "property-value"
-        | "outgoing-link";
+        "user" | "page" | "entity" | "property-value" | "outgoing-link";
       entityId: EntityId;
       propertyTypeBaseUrl?: BaseUrl;
       linkEntityTypeBaseUrl?: BaseUrl;
