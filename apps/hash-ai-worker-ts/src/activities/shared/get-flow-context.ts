@@ -101,8 +101,7 @@ const getPartialRunFlowWorkflowParams = async (params: {
   }
 
   const draftTriggerInputNames: (
-    | GoalFlowTriggerInput
-    | ManualInferenceTriggerInputName
+    GoalFlowTriggerInput | ManualInferenceTriggerInputName
   )[] = ["Create as draft", "draft"];
 
   const createEntitiesAsDraft =

@@ -26,10 +26,7 @@ export type GraphNode = GraphNodeItemOption;
 export type GraphEdge = GraphEdgeItemOption;
 
 export type SeriesOption =
-  | LineSeriesOption
-  | ScatterSeriesOption
-  | BarSeriesOption
-  | GraphSeriesOption;
+  LineSeriesOption | ScatterSeriesOption | BarSeriesOption | GraphSeriesOption;
 
 // Combine an Option type with only required components and charts via ComposeOption
 export type ECOption = echarts.ComposeOption<

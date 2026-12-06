@@ -21,8 +21,7 @@ const AdminUserPage: NextPageWithLayout = () => {
   const router = useRouter();
 
   const userEntityUuid = router.query["user-entity-uuid"] as
-    | AccountId
-    | undefined;
+    AccountId | undefined;
 
   const { userOrOrg, refetch, loading } = useUserOrOrg({
     accountOrAccountGroupId: userEntityUuid,

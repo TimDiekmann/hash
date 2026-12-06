@@ -85,8 +85,7 @@ export type BlockLoaderProps = {
  */
 const rewrittenPropertiesForTextualContent = (properties: PropertyObject) => {
   const textTokens = properties[textualContentPropertyTypeBaseUrl] as
-    | TextualContentPropertyValue
-    | undefined;
+    TextualContentPropertyValue | undefined;
 
   if (!textTokens || typeof textTokens === "string") {
     return properties;

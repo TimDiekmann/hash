@@ -16,10 +16,7 @@ export const useCreateGetCellContent = () => {
   const createGetCellContent = useCallback(
     (rows: LinkRow[]) =>
       ([colIndex, rowIndex]: Item):
-        | LinkCell
-        | SummaryChipCell
-        | LinkedWithCell
-        | ChipCell => {
+        LinkCell | SummaryChipCell | LinkedWithCell | ChipCell => {
         const row = rows[rowIndex];
 
         if (!row) {

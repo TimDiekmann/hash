@@ -19,8 +19,7 @@ export type BarChartGroupByPropertyVariant = {
 };
 
 export type BarChartDefinitionVariant =
-  | BarChartCountLinkedEntitiesVariant
-  | BarChartGroupByPropertyVariant;
+  BarChartCountLinkedEntitiesVariant | BarChartGroupByPropertyVariant;
 
 export type GraphChartDefinitionVariant = {
   /**

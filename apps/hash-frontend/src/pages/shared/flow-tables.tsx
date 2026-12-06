@@ -68,10 +68,7 @@ export const FlowTableWebChip = ({
 );
 
 export type SimpleFlowRunStatus =
-  | "Running"
-  | "Completed"
-  | "Abandoned"
-  | "Errored";
+  "Running" | "Completed" | "Abandoned" | "Errored";
 
 export const flowRunStatusToStatusText = (
   status: FlowRun["status"],

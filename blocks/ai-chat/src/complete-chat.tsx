@@ -386,8 +386,8 @@ export const CompleteChat: FunctionComponent<{
                 (
                   message,
                 ): message is
-                  | OpenAIChatMessage<"user">
-                  | OpenAIChatMessage<"assistant"> => "content" in message,
+                  OpenAIChatMessage<"user"> | OpenAIChatMessage<"assistant"> =>
+                  "content" in message,
               ),
             userMessage,
           ],

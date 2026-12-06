@@ -8,10 +8,7 @@ import type {
 import { isShortnameTaken as isShortnameTakenQuery } from "../../graphql/queries/user.queries";
 
 type ShortnameErrorCode =
-  | "IS_EMPTY"
-  | "IS_TOO_LONG"
-  | "IS_TOO_SHORT"
-  | "IS_TAKEN";
+  "IS_EMPTY" | "IS_TOO_LONG" | "IS_TOO_SHORT" | "IS_TAKEN";
 
 const getShortnameError = (error: string | undefined, isTouched: boolean) => {
   switch (error) {

@@ -52,9 +52,7 @@ const convertTitleToCamelCase = (title: string) =>
     .join("");
 
 type OntologyTypeWithMetadata =
-  | EntityTypeWithMetadata
-  | PropertyTypeWithMetadata
-  | DataTypeWithMetadata;
+  EntityTypeWithMetadata | PropertyTypeWithMetadata | DataTypeWithMetadata;
 
 const serializeTypeIds = (
   types: OntologyTypeWithMetadata[],

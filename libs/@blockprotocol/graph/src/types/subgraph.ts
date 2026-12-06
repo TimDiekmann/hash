@@ -39,10 +39,7 @@ export type EntityRootType = {
 };
 
 export type SubgraphRootType =
-  | DataTypeRootType
-  | PropertyTypeRootType
-  | EntityTypeRootType
-  | EntityRootType;
+  DataTypeRootType | PropertyTypeRootType | EntityTypeRootType | EntityRootType;
 
 export type Subgraph<RootType extends SubgraphRootType = SubgraphRootType> = {
   roots: RootType["vertexId"][];

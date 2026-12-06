@@ -113,8 +113,7 @@ export type DeleteEntityData = {
 };
 
 export type FilterOperatorType =
-  | FilterOperatorRequiringValue
-  | FilterOperatorWithoutValue;
+  FilterOperatorRequiringValue | FilterOperatorWithoutValue;
 
 export type FilterOperatorWithoutValue = "IS_DEFINED" | "IS_NOT_DEFINED";
 
@@ -180,8 +179,7 @@ type BeforeTrailingLast<
  * @todo remove this if we settle on a pattern that doesn't benefit from it
  */
 export type SimpleProperties<Properties extends EntityPropertiesObject> = {
-  [Key in keyof Properties as BeforeTrailingLast<
-    Extract<Key, string>,
-    "/"
-  >]: Properties[Key];
+  [
+    Key in keyof Properties as BeforeTrailingLast<Extract<Key, string>, "/">
+  ]: Properties[Key];
 };

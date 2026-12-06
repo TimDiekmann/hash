@@ -238,9 +238,7 @@ export type CommentHasParentLink = {
 export type CommentHasTextLink = { linkEntity: HasText; rightEntity: Text };
 
 export type CommentOutgoingLinkAndTarget =
-  | CommentAuthoredByLink
-  | CommentHasParentLink
-  | CommentHasTextLink;
+  CommentAuthoredByLink | CommentHasParentLink | CommentHasTextLink;
 
 export type CommentOutgoingLinksByLinkEntityTypeId = {
   "https://hash.ai/@hash/types/entity-type/authored-by/v/1": CommentAuthoredByLink;
